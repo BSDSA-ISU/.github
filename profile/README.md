@@ -9,6 +9,7 @@
   - [📚 Topics](#-topics)
   - [🎊 for fun projects](#-for-fun-projects)
   - [📔 Schedules](#-schedules)
+    - [BSDSA 2](#bsdsa-2)
     - [BSDSA 3](#bsdsa-3)
   - [📖 Students who's currently enrolled(github username)](#-students-whos-currently-enrolledgithub-username)
   - [Usernames who's a member on this group](#usernames-whos-a-member-on-this-group)
@@ -102,6 +103,21 @@
 - [sway config](https://github.com/BSDSA-ISU/Troys-sway-config)
 
 ## 📔 Schedules
+
+### BSDSA 2
+
+| Time | Monday | Tuesday | Wednesday | Thursday | Friday |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **7:00 AM – 8:00 AM** | **DSA 222** (Algorithms & Complexity)<br>*CL4 \| J. Bermusa (7:00–10:00 AM)* | **GEC 8** (The Contemporary World)<br>*R4 \| C. Cumlat (7:00–8:30 AM)* | | **DSA 223** (Artificial Intelligence)<br>*CL3 \| J. De Jesus (7:00–10:00 AM)* | **GEC 8** (The Contemporary World)<br>*R4 \| C. Cumlat (7:00–8:30 AM)* |
+| **8:00 AM – 9:00 AM** | **DSA 222** (Algorithms & Complexity)<br>*CL4 (Cont.)* | **GEC 8** (The Contemporary World)<br>*R4 (Ends 8:30 AM)* | **GEC 9** (Life and Works of Rizal)<br>*R4 / CSS \| J. Pamittan (8:30–10:00 AM)* | **DSA 223** (Artificial Intelligence)<br>*CL3 (Cont.)* | **GEC 8** (Ends 8:30 AM)<br>**GEC 9** (Starts 8:30 AM) |
+| **9:00 AM – 10:00 AM** | **DSA 222** (Algorithms & Complexity)<br>*CL4 (Cont.)* | | **GEC 9** (Life and Works of Rizal)<br>*R4 / CSS (Cont.)* | **DSA 223** (Artificial Intelligence)<br>*CL3 (Cont.)* | **GEC 9** (Life and Works of Rizal)<br>*R4 / CSS \| J. Pamittan (Ends 10:00 AM)* |
+| **10:00 AM – 11:00 AM** | | **DSA 221** (Information Management)<br>*CL3 \| D. Sayo (10:00 AM–1:00 PM)* | | **PE 4** (Physical Activity & Fitness IV)<br>*GYM \| R. Agustin (10:00 AM–12:00 PM)* | |
+| **11:00 AM – 12:00 PM** | **DSA 222** (Algorithms & Complexity)<br>*R2 \| J. Bermusa* | **DSA 221** (Information Management)<br>*CL3 (Cont.)* | **DSA 222** (Algorithms & Complexity)<br>*R2 \| J. Bermusa* | **PE 4** (Physical Activity & Fitness IV)<br>*GYM (Cont.)* | **DSA 221** (Information Management)<br>*CSS \| D. Sayo* |
+| **12:00 PM – 1:00 PM** | | **DSA 221** (Information Management)<br>*CL3 (Ends 1:00 PM)* | | | |
+| **1:00 PM – 2:00 PM** | **DSA 224** (Info. Presentation & Visualization)<br>*CL4 \| D. Sayo* | | **DSA 224** (Info. Presentation & Visualization)<br>*CL4 \| D. Sayo (1:00–5:00 PM)* | | |
+| **2:00 PM – 3:00 PM** | | **DSA 223** (Artificial Intelligence)<br>*R6 \| J. De Jesus (2:30–4:30 PM)* | **DSA 224** (Info. Presentation & Visualization)<br>*CL4 (Cont.)* | | |
+| **3:00 PM – 4:00 PM** | **DSA Inst 2** (Entrepreneurial Management)<br>*CSS \| J. Gollayan (3:00–5:00 PM)* | **DSA 223** (Artificial Intelligence)<br>*R6 (Cont.)* | **DSA 224** (Info. Presentation & Visualization)<br>*CL4 (Cont.)* | | |
+| **4:00 PM – 5:00 PM** | **DSA Inst 2** (Entrepreneurial Management)<br>*CSS (Cont.)* | **DSA 223** (Artificial Intelligence)<br>*R6 (Ends 4:30 PM)* | **DSA 224** (Info. Presentation & Visualization)<br>*CL4 (Cont.)* | **DSA 221** (Information Management)<br>*CSS \| D. Sayo* | |
 
 ### BSDSA 3
 
