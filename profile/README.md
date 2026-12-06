@@ -1,5 +1,21 @@
 # Welcome to BSDSA
 
+- [Welcome to BSDSA](#welcome-to-bsdsa)
+  - [❓ who are we?](#-who-are-we)
+  - [🚀 Our Goals](#-our-goals)
+  - [📚 What We Learn Here](#-what-we-learn-here)
+  - [🤔 What jobs you can get on the course BSDSA?](#-what-jobs-you-can-get-on-the-course-bsdsa)
+  - [🥯 Here are some repositories/projects made by us](#-here-are-some-repositoriesprojects-made-by-us)
+  - [📚 Topics](#-topics)
+  - [🎊 for fun projects](#-for-fun-projects)
+  - [📔 Schedules](#-schedules)
+    - [BSDSA 3](#bsdsa-3)
+  - [📖 Students who's currently enrolled(github username)](#-students-whos-currently-enrolledgithub-username)
+  - [Usernames who's a member on this group](#usernames-whos-a-member-on-this-group)
+  - [Want to join?](#want-to-join)
+  - [Top contributor/s](#top-contributors)
+  - [Profile Contributors](#profile-contributors)
+
 ## ❓ who are we?
 
 - We are the students of BSDSA ISU currently located in San Fabian, Echague Isabela.
@@ -84,6 +100,21 @@
 ## 🎊 for fun projects
 
 - [sway config](https://github.com/BSDSA-ISU/Troys-sway-config)
+
+## 📔 Schedules
+
+### BSDSA 3
+
+| Time | Monday | Tuesday | Wednesday | Thursday | Friday |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **7:00 AM – 8:00 AM** | | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | | |
+| **8:00 AM – 9:00 AM** | **DSA 322** (Information Security and Data Privacy)<br>*ITLAB 2* | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | | |
+| **9:00 AM – 10:00 AM** | | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | | |
+| **10:00 AM – 1:00 PM** | | | | | **DSA 321** (Principles of Big Data)<br>*CL2* |
+| **1:00 PM – 2:00 PM** | **DSA 321** (Principles of Big Data)<br>*R1* | **DSA Elec 1** (Environmental Science)<br>*R4 (1:00 PM – 2:30 PM)* | **DSA 323** (Special Topics in Data Science)<br>*CSS* | **DSA Elec 1** (Environmental Science)<br>*R4 (1:00 PM – 2:30 PM)* | |
+| **2:00 PM – 3:00 PM** | **DSA 322** (Information Security and Data Privacy)<br>*CL2 (2:00 PM – 5:00 PM)* | **DSA Elec 1** (Environmental Science)<br>*R4 (Ends 2:30 PM)* | | **DSA Elec 1** (Environmental Science)<br>*R4 (Ends 2:30 PM)* | **DSA 322** (Information Security and Data Privacy)<br>*R3* |
+| **3:00 PM – 4:00 PM** | **DSA 322** (Information Security and Data Privacy)<br>*CL2 (Cont.)* | **DSA 323** (Special Topics in Data Science)<br>*CSS* | | | |
+| **4:00 PM – 5:00 PM** | **DSA 322** (Information Security and Data Privacy)<br>*CL2 (Cont.)* | **DSA 321** (Principles of Big Data)<br>*IT LAB 1* | | **DSA 325** (Elective 2)<br>*R5* | **DSA 325** (Elective 2)<br>*R3* |
 
 ## 📖 Students who's currently enrolled(github username)
 
