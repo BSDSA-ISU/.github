@@ -119,6 +119,8 @@
 | **3:00 PM – 4:00 PM** | **DSA Inst 2** (Entrepreneurial Management)<br>*CSS \| J. Gollayan (3:00–5:00 PM)* | **DSA 223** (Artificial Intelligence)<br>*R6 (Cont.)* | **DSA 224** (Info. Presentation & Visualization)<br>*CL4 (Cont.)* | | |
 | **4:00 PM – 5:00 PM** | **DSA Inst 2** (Entrepreneurial Management)<br>*CSS (Cont.)* | **DSA 223** (Artificial Intelligence)<br>*R6 (Ends 4:30 PM)* | **DSA 224** (Info. Presentation & Visualization)<br>*CL4 (Cont.)* | **DSA 221** (Information Management)<br>*CSS \| D. Sayo* | |
 
+---
+
 ### BSDSA 3
 
 | Time | Monday | Tuesday | Wednesday | Thursday | Friday |
