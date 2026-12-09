@@ -125,9 +125,9 @@
 
 | Time | Monday | Tuesday | Wednesday | Thursday | Friday |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **7:00 AM – 8:00 AM** | | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | | |
-| **8:00 AM – 9:00 AM** | **DSA 322** (Information Security and Data Privacy)<br>*ITLAB 2* | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | | |
-| **9:00 AM – 10:00 AM** | | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | | |
+| **7:00 AM – 8:00 AM** | | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | **DSA 324** (Research Methods)<br>*CL4* | |
+| **8:00 AM – 9:00 AM** | **DSA 322** (Information Security and Data Privacy)<br>*ITLAB 2* | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | **DSA 324** (Research Methods)<br>*CL4* | |
+| **9:00 AM – 10:00 AM** | | **DSA 325** (Elective 2)<br>*CL4* | **DSA 323** (Special Topics in Data Science)<br>*CL1* | **DSA 324** (Research Methods)<br>*CL4* | **DSA 324** (Research Methods)<br>*RX* |
 | **10:00 AM – 1:00 PM** | | | | | **DSA 321** (Principles of Big Data)<br>*CL2* |
 | **1:00 PM – 2:00 PM** | **DSA 321** (Principles of Big Data)<br>*R1* | **DSA Elec 1** (Environmental Science)<br>*R4 (1:00 PM – 2:30 PM)* | **DSA 323** (Special Topics in Data Science)<br>*CSS* | **DSA Elec 1** (Environmental Science)<br>*R4 (1:00 PM – 2:30 PM)* | |
 | **2:00 PM – 3:00 PM** | **DSA 322** (Information Security and Data Privacy)<br>*CL2 (2:00 PM – 5:00 PM)* | **DSA Elec 1** (Environmental Science)<br>*R4 (Ends 2:30 PM)* | | **DSA Elec 1** (Environmental Science)<br>*R4 (Ends 2:30 PM)* | **DSA 322** (Information Security and Data Privacy)<br>*R3* |
